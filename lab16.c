@@ -28,8 +28,8 @@ main() {
 	print_array(arr1, size);
 
 	
-	/*printf("\n\nМассив с удаленными элементами:\n");
-	print_array(arr, delete_k(arr, size));*/
+	printf("\n\nМассив с удаленными элементами:\n");
+	print_array(arr, delete_k(arr, size));
 
 	int number;
 	int* p_size = &size;
@@ -127,3 +127,4 @@ double* insert(double* p_arr, int* n, int num) {
 	return p_arr;
 
 }
+
