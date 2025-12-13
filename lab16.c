@@ -96,7 +96,7 @@ int delete_k(double* p_arr, int n) {
 			for (int j = i; j < (n - 1); j++) p_arr[j] = p_arr[j + 1];
 			i--;
 		}
-	return p_arr;
+	return n - count;
 
 }
 
@@ -125,4 +125,5 @@ double* insert(double* p_arr, int* n, int num) {
 	*n = size_n;
 
 	return p_arr;
+
 }
