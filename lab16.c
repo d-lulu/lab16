@@ -31,10 +31,9 @@ main() {
 	printf("\n\nМассив с удаленными элементами:\n");
 	print_array(arr, delete_k(arr, size));
 
-	int number;
+	full_el(arr, size);
+	int number = -999;
 	int* p_size = &size;
-	printf("\n\nВведите число, которое нужно вставить перед первым отрицательным элементом: ");
-	scanf("%d", &number);
 	printf("\nМассив с добавленным элементом:\n");
 	print_array(insert(arr, p_size, number), size);
 
@@ -127,4 +126,5 @@ double* insert(double* p_arr, int* n, int num) {
 	return p_arr;
 
 }
+
 
